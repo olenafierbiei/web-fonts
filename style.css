@@ -1,0 +1,90 @@
+.francois-one-regular {
+  font-family: "Francois One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.pt-sans-regular {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.farro-light {
+  font-family: "Farro", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  line-height: ;
+}
+
+body {
+  box-sizing: border-box;
+  margin: 120px;
+  text-align: left;
+  display: flex;
+  line-height: 50px;
+  font-size: 26px;
+}
+
+header {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav li {
+  margin-right: 40px;
+}
+
+nav li:last-child {
+  margin-right: 0;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+h2 {
+  font-size: 36px;
+  margin: 40px 0 40px 0;
+}
+
+.farro-light {
+  font-weight: normal;
+  font-size: 20px;
+  display: inline-block;
+  margin-left: 10px;
+  transform: translateY(-30px);
+}
+
+.plus-list {
+  list-style: none;
+  padding: 0;
+}
+
+.plus-list li {
+  position: relative;
+}
+
+.plus-list li::before {
+  content: "+";
+  margin-right: 8px;
+  color: black;
+  font-weight: bold;
+}
+
+a {
+  color: black;
+  font-weight: bold;
+}
+
+.material-symbols-outlined {
+  color: orange;
+}
